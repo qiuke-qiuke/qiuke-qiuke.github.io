@@ -531,6 +531,11 @@ html {
   object-fit: contain;
 }
 
+.experience-logo-xsquare {
+  max-width: 72px;
+  max-height: 50px;
+}
+
 .experience-body {
   align-self: center;
   padding: 28px 32px 28px 0;
@@ -800,6 +805,11 @@ html {
   .experience-logo {
     max-width: 66px;
     max-height: 50px;
+  }
+
+  .experience-logo-xsquare {
+    max-width: 54px;
+    max-height: 40px;
   }
 
   .experience-body {

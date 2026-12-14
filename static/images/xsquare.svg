@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101.42" height="70" viewBox="0 0 101.42 70" fill="none">
+  <title>X Square Robot</title>
+  <g clip-path="url(#xsquare-clip)">
+    <path d="M17.3477 70H-0.00195312L49.9883 0H67.3379L17.3477 70ZM70.7383 70H53.3682L39.8779 51.0693V51.0596L48.5479 38.9297L70.7383 70ZM81.7881 0C92.6281 0 101.408 8.83016 101.408 19.6602C101.408 30.49 92.6282 39.2802 81.7783 39.2803H79.6982L101.42 70H84.0703L62.3486 39.2803H62.3379L55.3379 29.4199L57.6377 26.1699H78.6377C82.2477 26.1699 85.168 23.2496 85.168 19.6396C85.1677 16.0298 82.2376 13.1104 78.6377 13.1104H66.9883L76.3477 0H81.7881ZM31.207 14.6699L22.5273 26.8203L3.39746 0H20.7275L31.207 14.6699Z" fill="url(#xsquare-gradient)"/>
+  </g>
+  <defs>
+    <linearGradient id="xsquare-gradient" x1="-1.01617" y1="72.8376" x2="102.741" y2="82.2333" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7ABFFF"/>
+      <stop offset="0.331731" stop-color="#4958FF"/>
+      <stop offset="0.629808" stop-color="#FF2E84"/>
+      <stop offset="1" stop-color="#FF7969"/>
+    </linearGradient>
+    <clipPath id="xsquare-clip">
+      <rect width="101.42" height="70"/>
+    </clipPath>
+  </defs>
+</svg>

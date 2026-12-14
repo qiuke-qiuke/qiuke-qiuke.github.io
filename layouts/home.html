@@ -105,7 +105,7 @@
         <span class="experience-marker" aria-hidden="true"></span>
         <article class="profile-card experience-card">
           <div class="experience-logo-panel">
-            <img class="experience-logo" src="{{ .logo }}" alt="{{ .logoAlt }}" loading="lazy">
+            <img class="experience-logo{{ with .logoClass }} {{ . }}{{ end }}" src="{{ .logo }}" alt="{{ .logoAlt }}" loading="lazy">
           </div>
           <div class="experience-body">
             <p class="experience-institution">{{ .institution }}</p>

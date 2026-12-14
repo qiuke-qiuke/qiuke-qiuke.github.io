@@ -52,9 +52,17 @@ education:
     text: "Minor in Mathematics"
 experienceTitle: "Internships"
 experience:
+  - startDate: "Oct 2026"
+    endDate: "(Perhaps) Feb 2027"
+    institution: "X Square Robot Technology (Shenzhen) Co., Ltd."
+    lines:
+      - "Probabilistic contact estimation and compliant control"
+    logo: "/images/xsquare.svg"
+    logoAlt: "X Square Robot logo"
+    logoClass: "experience-logo-xsquare"
   - startDate: "Nov 2024"
     endDate: "Jan 2025"
-    institution: "Zhejiang Humanoid Robot Innovation Center Co. Ltd."
+    institution: "Zhejiang Humanoid Robot Innovation Center Co., Ltd."
     lines:
       - "Dynamic parameter identification and control optimisation"
       - "Inverse kinematics analysis of parallel joint mechanisms"
@@ -62,7 +70,7 @@ experience:
     logoAlt: "ZJHumanoid logo"
   - startDate: "Jul 2021"
     endDate: "Aug 2021"
-    institution: "ABB Corporate Research Center, ABB Engineering (Shanghai) Ltd."
+    institution: "ABB Corporate Research Center, ABB Engineering (Shanghai) Co., Ltd."
     lines:
       - "High-precision on-site calibration for industrial manipulators"
     logo: "/images/abb.svg"

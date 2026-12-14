@@ -52,6 +52,14 @@ education:
     text: "辅修数学"
 experienceTitle: "实习经历"
 experience:
+  - startDate: "2026年10月"
+    endDate: "（可能）2027年2月"
+    institution: "自变量机器人科技（深圳）有限公司"
+    lines:
+      - "接触估计的概率方法与柔顺控制"
+    logo: "/images/xsquare.svg"
+    logoAlt: "自变量机器人标志"
+    logoClass: "experience-logo-xsquare"
   - startDate: "2024年11月"
     endDate: "2025年1月"
     institution: "浙江人形机器人创新中心有限公司"
