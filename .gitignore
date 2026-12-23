@@ -2,3 +2,5 @@
 /resources/_gen/
 /.hugo_build.lock
 hugo_stats.json
+static/images/*.eps
+static/images/*.pdf
