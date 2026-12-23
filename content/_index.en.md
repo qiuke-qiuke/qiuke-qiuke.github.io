@@ -12,14 +12,14 @@ news:
 publicationsTitle: "Publications"
 publications:
   - title: "External force estimation in continuum robots: Closed-form solution, solver and validation"
-    image: "/images/publication-placeholder.svg"
+    image: "/images/ijrr2.svg"
     authors: "**Ke Qiu**, Fei Wang, Sven Lilge, Yujie Cui, Rong Xiong, Haojian Lu, Yue Wang"
-    venue: "Under review. Submitted to *The International Journal of Robotics Research*"
+    venue: "Accepted by *The International Journal of Robotics Research*"
     links:
       - label: "Video"
         url: "https://www.bilibili.com/video/BV1m1cczvEqu/"
   - title: "An actuator space optimal kinematic path tracking framework for tendon-driven continuum robots: Theory, algorithm and validation"
-    image: "/images/publication-placeholder.svg"
+    image: "/images/ijrr1.svg"
     authors: "**Ke Qiu**, Hongye Zhang, Jingyu Zhang, Rong Xiong, Haojian Lu, Yue Wang"
     venue: "*The International Journal of Robotics Research*, 2025"
     links:
@@ -28,7 +28,7 @@ publications:
       - label: "Code"
         url: "https://github.com/qiuke-qiuke/micsolver"
   - title: "An efficient multi-solution solver for the inverse kinematics of 3-section constant-curvature robots"
-    image: "/images/publication-placeholder.svg"
+    image: "/images/rss.svg"
     authors: "**Ke Qiu**, Jingyu Zhang, Danying Sun, Rong Xiong, Haojian Lu, Yue Wang"
     venue: "*Robotics: Science and Systems*, 2023"
     links:
