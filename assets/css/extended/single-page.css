@@ -16,10 +16,10 @@ html {
   top: 0;
   z-index: 100;
   background: color-mix(in srgb, var(--theme) 92%, transparent);
-  backdrop-filter: blur(12px);
+  backdrop-filter: blur(6px);
 }
 
-.list .header {
+:root:not([data-theme="dark"]) .list .header {
   background: color-mix(in srgb, var(--code-bg) 92%, transparent);
 }
 
@@ -233,24 +233,24 @@ html {
 }
 
 .publication-card {
+  --publication-padding-y: 32px;
   display: grid;
   grid-template-columns: minmax(230px, 30%) minmax(0, 1fr);
-  min-height: 230px;
   padding-left: 38px;
   overflow: hidden;
 }
 
 .publication-figure {
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 230px;
-  padding: 24px;
+  /* Let the text determine the grid row height, independent of the SVG. */
+  position: relative;
+  margin-block: var(--publication-padding-y);
 }
 
 .publication-image {
+  position: absolute;
+  inset: 0;
   display: block;
+  margin: auto;
   width: auto;
   height: auto;
   max-width: 100%;
@@ -261,13 +261,12 @@ html {
 }
 
 .publication-body {
-  align-self: center;
-  padding: 32px 38px;
+  padding: var(--publication-padding-y) 38px;
 }
 
 .publication-header h3 {
   margin: 0 0 16px;
-  font-size: clamp(20px, 2.5vw, 25px);
+  font-size: clamp(18px, 2.1vw, 20px);
   letter-spacing: -0.018em;
   line-height: 1.35;
 }
@@ -427,12 +426,25 @@ html {
   line-height: 1.6;
 }
 
+.education-body a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 .education-card .education-institution,
 .experience-card .experience-institution {
   color: var(--primary);
   font-size: 17px;
   font-weight: 700;
   letter-spacing: 0.025em;
+}
+
+.experience-subheading {
+  margin: 32px auto 24px;
+  text-align: center;
+  font-size: clamp(22px, 3.5vw, 26px);
+  line-height: 1.2;
 }
 
 .experience-timeline {
@@ -735,7 +747,7 @@ html {
   }
 
   .publication-figure {
-    min-height: 0;
+    margin: 24px 24px 0;
     aspect-ratio: 3 / 2;
   }
 
