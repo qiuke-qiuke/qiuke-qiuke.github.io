@@ -83,7 +83,7 @@
           <div class="education-body">
             <p class="education-institution">{{ .institution }}</p>
             <h3>{{ .title }}</h3>
-            <p>{{ replace (.text | markdownify) `<a href="https://` `<a target="_blank" rel="noopener noreferrer" href="https://` | safeHTML }}</p>
+            <p>{{ partial "supervisor-links.html" .text }}</p>
           </div>
         </article>
       </div>
@@ -118,7 +118,7 @@
           <div class="experience-body">
             <p class="experience-institution">{{ .institution }}</p>
             {{- range .lines }}
-            <p class="experience-detail">{{ . }}</p>
+            <p class="experience-detail">{{ partial "supervisor-links.html" . }}</p>
             {{- end }}
           </div>
         </article>
@@ -138,7 +138,7 @@
       <a class="profile-card researcher-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
         <img class="researcher-image" src="{{ .image }}" alt="{{ .label }}" loading="lazy" style="object-position: {{ .imagePosition | default "center" }};">
         <span class="researcher-meta">
-          <span>{{ .label }}</span><span class="link-arrow" aria-hidden="true">↗</span>
+          <span class="researcher-name">{{ .label }}<span class="link-arrow" aria-hidden="true">↗</span></span>
         </span>
       </a>
       {{- end }}

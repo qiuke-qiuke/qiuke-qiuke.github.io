@@ -426,7 +426,8 @@ html {
   line-height: 1.6;
 }
 
-.education-body a {
+.education-body a,
+.experience-detail a {
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 0.15em;
@@ -596,7 +597,8 @@ html {
 }
 
 .researcher-link {
-  display: block;
+  display: grid;
+  grid-template-rows: auto 1fr;
   min-height: 0;
   padding: 0;
   overflow: hidden;
@@ -608,20 +610,27 @@ html {
 .researcher-image {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 2;
   border-bottom: 1px solid var(--tertiary);
   object-fit: cover;
 }
 
 .researcher-meta {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  padding: 12px 14px;
+  display: grid;
+  place-items: center;
+  padding: 12px 32px;
+}
+
+.researcher-name {
+  position: relative;
 }
 
 .link-arrow {
+  position: absolute;
+  left: calc(100% + 6px);
+  top: 50%;
+  translate: 0 -50%;
   color: var(--secondary);
   font-size: 14px;
   transition: color 160ms ease, transform 160ms ease;

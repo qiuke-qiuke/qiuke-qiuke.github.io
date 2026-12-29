@@ -80,6 +80,7 @@ internships:
     institution: "X Square Robot Technology (Shenzhen) Co., Ltd."
     lines:
       - "Probabilistic contact estimation and compliant control"
+      - "Supervised by Dr. [Yuquan Wang](https://ywang-robotics.github.io/) and Prof. [Sichao Liu](https://sites.google.com/view/sichao-liu/home)"
     logo: "/experience/xsquare.svg"
     logoAlt: "X Square Robot logo"
     logoClass: "experience-logo-xsquare"
