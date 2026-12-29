@@ -55,7 +55,7 @@ publications:
     links:
       - label: "论文"
         url: "https://www.roboticsproceedings.org/rss19/p091.html"
-      - label: "主页"
+      - label: "网页"
         url: "https://sites.google.com/view/micsolver/home"
 educationTitle: "教育经历"
 fromLabel: "自"
